@@ -3,6 +3,7 @@
 [![PyPI version](https://img.shields.io/pypi/v/solvemoor.svg)](https://pypi.org/project/solvemoor/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Python >= 3.9](https://img.shields.io/badge/python-%3E%3D3.9-blue.svg)](https://www.python.org/)
+[![Claim $0.10 Test Credit](https://solvemoor.com/api/public/badge/GH_PY_TRIAL.svg)](https://solvemoor.com/go/GH_PY_TRIAL)
 
 Official Python SDK (sync & async) for the [Solvemoor](https://solvemoor.com) Client API (`https://api.solvemoor.com`).
 
